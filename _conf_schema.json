@@ -47,5 +47,31 @@
     "type": "bool",
     "hint": "开启后会保存所有语音到本地（SILK原始格式）",
     "default": true
+  },
+  "enable_smart_features": {
+    "description": "启用智能功能",
+    "type": "bool",
+    "hint": "包括消息聚合、AI分析、自动提醒、链接处理、智能标签",
+    "default": true
+  },
+  "qwen_api_key": {
+    "description": "通义千问API密钥",
+    "type": "string",
+    "hint": "智能功能必需。获取地址: https://dashscope.console.aliyun.com/",
+    "obvious_hint": true,
+    "default": ""
+  },
+  "qwen_model": {
+    "description": "通义千问模型",
+    "type": "string",
+    "hint": "默认qwen-turbo（便宜），可选qwen-plus、qwen-max",
+    "default": "qwen-turbo"
+  },
+  "smart_whitelist_mode": {
+    "description": "智能功能白名单模式",
+    "type": "bool",
+    "hint": "开启后，只对白名单中的会话启用智能分析，节省AI成本",
+    "default": false
   }
 }
+
