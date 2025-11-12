@@ -1,5 +1,5 @@
-name: wechat_history
-desc: 微信聊天记录自动保存到MySQL数据库，支持图片、语音存储和全文搜索
-version: v1.0.0
+name: wechat_collection_assistant
+desc: 给他发送任何东西，他都帮你收纳好形成markdown，发送提醒的话也会给你提醒
+version: v1.0.2
 author: chan
-repo: https://github.com/cxl/wechat_history.git
+repo: https://github.com/cxlmax/astrbot_plugin_wechat_collection_assistant.git

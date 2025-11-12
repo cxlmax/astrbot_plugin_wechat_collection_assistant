@@ -27,16 +27,15 @@ import json
 # 数据库依赖
 import mysql.connector
 
-# 新增：导入所有新模块
-from aggregator.message_aggregator import MessageAggregator
-from ai_analyzer.qwen_agent import QwenAgentAnalyzer
-from handlers.base import TaskDispatcher
-from handlers.reminder_handler import ReminderHandler
-from handlers.tag_handler import TagHandler, TagNormalizer, TagManager
-from handlers.link_handler.handlers import LinkProcessor
-from storage.database import init_extended_tables
-from storage.markdown_writer import MarkdownWriter
-from utils.db_manager import DatabaseManager  # 新增：数据库管理器
+from .aggregator.message_aggregator import MessageAggregator
+from .ai_analyzer.qwen_agent import QwenAgentAnalyzer
+from .handlers.base import TaskDispatcher
+from .handlers.reminder_handler import ReminderHandler
+from .handlers.tag_handler import TagHandler, TagNormalizer, TagManager
+from .handlers.link_handler.handlers import LinkProcessor
+from .storage.database import init_extended_tables
+from .storage.markdown_writer import MarkdownWriter
+from .utils.db_manager import DatabaseManager  # 新增：数据库管理器
 
 try:
     from apscheduler.schedulers.asyncio import AsyncIOScheduler
